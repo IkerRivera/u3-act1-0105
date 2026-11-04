@@ -1,6 +1,6 @@
 import os
 import pandas as pd
-## Nahum flores 0065
+## Iker Montoya 0105
 # URL del dataset público
 url = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv"
 # Descargar y cargar el CSV
@@ -14,4 +14,13 @@ print(datos.head())
 print()
 print("\nCANTIDAD DE FILAS Y COLUMNAS")
 print(datos.shape)
-
+print("\\nINFORMACION DEL DATASET")
+print(datos.info())
+print("\\nCARACTERISTICAS (X) columnas especies ")
+X = datos.drop(columns=["species"])
+print(X.head())
+print("\\nVARIABLE OBJETIVO (y)")
+y = datos["species"]
+print(y.head())
+print("\\nESPECIES REGISTRADAS")
+print(y.unique())
